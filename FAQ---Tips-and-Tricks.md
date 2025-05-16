@@ -1,5 +1,5 @@
 1. How do I read the code to determine driver and operator controls? 
 
-The configureBindings method in RobotContainer.java  [is where the rubber meets the road](https://github.com/TheHighlanders/Reefscape-2025/blob/main/src/main/java/frc/robot/RobotContainer.java#L92C16-L92C33). In configureBindings we call methods on buttons to bind commands to those buttons such as driver.x().onTrue(drive.pointWheelsInXPattern().withName("X Pattern Wheels"));
+The `configureBindings` method in `RobotContainer.java` [is where the rubber meets the road](https://github.com/TheHighlanders/Reefscape-2025/blob/main/src/main/java/frc/robot/RobotContainer.java#L92C16-L92C33). In configureBindings we call methods on buttons to bind commands to those buttons such as `driver.x().onTrue(drive.pointWheelsInXPattern().withName("X Pattern Wheels"));`
 
 There are multiple ways to bind buttons to commands depending on the specific behavior you want such as whileHeld, toggleOnTrue or combining inputs so commands only run when multiple buttons are pressed (eg: manual elevator mode). The available ways to bind buttons and commands are detailed in the [docs here](https://docs.wpilib.org/en/stable/docs/software/commandbased/binding-commands-to-triggers.html).
